@@ -1,0 +1,334 @@
+I[21:38:33.177] Ubuntu clangd version 14.0.6
+I[21:38:33.177] Features: linux+grpc
+I[21:38:33.177] PID: 1246
+I[21:38:33.177] Working directory: /google/devshell/editor/code-oss-for-cloud-shell
+I[21:38:33.177] argv[0]: /usr/bin/clangd
+I[21:38:33.181] Starting LSP over stdin/stdout
+I[21:38:33.187] <-- initialize(0)
+I[21:38:33.200] --> reply:initialize(0) 12 ms
+I[21:38:33.766] <-- initialized
+I[21:38:33.799] <-- textDocument/didOpen
+I[21:38:33.825] Failed to find compilation database for /home/leonardojulianplus/Calculadora.c
+I[21:38:33.825] ASTWorker building file /home/leonardojulianplus/Calculadora.c version 1 with command clangd fallback
+[/home/leonardojulianplus]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/leonardojulianplus/Calculadora.c
+I[21:38:33.897] --> textDocument/clangd.fileStatus
+I[21:38:34.138] --> textDocument/clangd.fileStatus
+I[21:38:34.138] --> textDocument/clangd.fileStatus
+I[21:38:34.142] --> workspace/semanticTokens/refresh(0)
+I[21:38:34.220] <-- reply(0)
+I[21:38:34.221] --> textDocument/publishDiagnostics
+I[21:38:34.222] --> textDocument/clangd.fileStatus
+I[21:38:38.663] <-- textDocument/documentSymbol(1)
+I[21:38:38.663] --> reply:textDocument/documentSymbol(1) 0 ms
+I[21:38:38.665] --> textDocument/clangd.fileStatus
+I[21:38:38.686] <-- textDocument/documentLink(2)
+I[21:38:38.686] --> reply:textDocument/documentLink(2) 0 ms
+I[21:38:38.686] --> textDocument/clangd.fileStatus
+I[21:38:38.686] <-- clangd/inlayHints(3)
+I[21:38:38.686] <-- textDocument/documentSymbol(4)
+I[21:38:38.686] <-- textDocument/semanticTokens/full(5)
+I[21:38:38.690] --> reply:clangd/inlayHints(3) 3 ms
+I[21:38:38.690] --> reply:textDocument/documentSymbol(4) 3 ms
+I[21:38:38.690] --> reply:textDocument/semanticTokens/full(5) 3 ms
+I[21:38:38.690] --> textDocument/clangd.fileStatus
+I[21:38:41.338] <-- textDocument/semanticTokens/full/delta(6)
+I[21:38:41.338] --> reply:textDocument/semanticTokens/full/delta(6) 0 ms
+I[21:38:41.338] --> textDocument/clangd.fileStatus
+I[21:38:49.573] <-- textDocument/documentLink(7)
+I[21:38:49.574] --> reply:textDocument/documentLink(7) 0 ms
+I[21:38:49.574] --> textDocument/clangd.fileStatus
+I[21:38:57.842] <-- textDocument/documentLink(8)
+I[21:38:57.843] --> reply:textDocument/documentLink(8) 0 ms
+I[21:38:57.843] --> textDocument/clangd.fileStatus
+I[21:38:58.088] <-- textDocument/documentSymbol(9)
+I[21:38:58.088] --> reply:textDocument/documentSymbol(9) 0 ms
+I[21:38:58.088] --> textDocument/clangd.fileStatus
+I[21:39:12.497] <-- clangd/inlayHints(10)
+I[21:39:12.497] --> reply:clangd/inlayHints(10) 0 ms
+I[21:39:12.497] --> textDocument/clangd.fileStatus
+I[21:40:33.231] <-- clangd/inlayHints(11)
+I[21:40:33.232] --> reply:clangd/inlayHints(11) 0 ms
+I[21:40:33.232] --> textDocument/clangd.fileStatus
+I[21:44:07.407] <-- clangd/inlayHints(12)
+I[21:44:07.407] --> reply:clangd/inlayHints(12) 0 ms
+I[21:44:07.407] --> textDocument/clangd.fileStatus
+I[21:44:11.753] <-- clangd/inlayHints(13)
+I[21:44:11.753] --> reply:clangd/inlayHints(13) 0 ms
+I[21:44:11.753] --> textDocument/clangd.fileStatus
+I[21:44:14.416] <-- clangd/inlayHints(14)
+I[21:44:14.416] --> reply:clangd/inlayHints(14) 0 ms
+I[21:44:14.416] --> textDocument/clangd.fileStatus
+I[21:44:21.089] <-- clangd/inlayHints(15)
+I[21:44:21.090] --> reply:clangd/inlayHints(15) 0 ms
+I[21:44:21.090] --> textDocument/clangd.fileStatus
+I[21:44:24.055] <-- textDocument/didOpen
+I[21:44:24.055] <-- textDocument/documentSymbol(16)
+I[21:44:24.055] <-- textDocument/semanticTokens/full(17)
+I[21:44:24.055] <-- textDocument/codeAction(18)
+I[21:44:24.056] Failed to find compilation database for /home/leonardojulianplus/SumarEntero.c
+I[21:44:24.057] ASTWorker building file /home/leonardojulianplus/SumarEntero.c version 1 with command clangd fallback
+[/home/leonardojulianplus]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/leonardojulianplus/SumarEntero.c
+I[21:44:24.064] --> textDocument/clangd.fileStatus
+I[21:44:24.122] <-- textDocument/documentLink(19)
+I[21:44:24.143] --> workspace/semanticTokens/refresh(1)
+I[21:44:24.172] --> textDocument/publishDiagnostics
+I[21:44:24.172] --> reply:textDocument/documentSymbol(16) 116 ms
+I[21:44:24.172] --> reply:textDocument/semanticTokens/full(17) 116 ms
+I[21:44:24.175] <-- $/cancelRequest
+I[21:44:24.175] <-- textDocument/documentSymbol(20)
+I[21:44:24.175] <-- textDocument/codeAction(21)
+I[21:44:24.184] --> reply:textDocument/codeAction(18) 128 ms
+I[21:44:24.184] --> reply:textDocument/documentLink(19) 62 ms
+I[21:44:24.184] --> reply:textDocument/documentSymbol(20) 9 ms
+I[21:44:24.184] --> reply:textDocument/codeAction(21) 9 ms
+I[21:44:24.184] --> textDocument/clangd.fileStatus
+I[21:44:24.199] <-- reply(1)
+I[21:44:24.243] <-- clangd/inlayHints(22)
+I[21:44:24.244] --> reply:clangd/inlayHints(22) 0 ms
+I[21:44:24.244] --> textDocument/clangd.fileStatus
+I[21:44:25.015] <-- textDocument/semanticTokens/full/delta(23)
+I[21:44:25.015] --> reply:textDocument/semanticTokens/full/delta(23) 0 ms
+I[21:44:25.015] --> textDocument/clangd.fileStatus
+I[21:44:33.093] <-- textDocument/didOpen
+I[21:44:33.093] Failed to find compilation database for /home/leonardojulianplus/practicac.c
+I[21:44:33.093] ASTWorker building file /home/leonardojulianplus/practicac.c version 1 with command clangd fallback
+[/home/leonardojulianplus]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/leonardojulianplus/practicac.c
+I[21:44:33.095] <-- textDocument/documentSymbol(24)
+I[21:44:33.095] <-- textDocument/codeAction(25)
+I[21:44:33.095] --> textDocument/clangd.fileStatus
+I[21:44:33.129] --> workspace/semanticTokens/refresh(2)
+I[21:44:33.129] --> textDocument/clangd.fileStatus
+I[21:44:33.129] --> textDocument/clangd.fileStatus
+I[21:44:33.131] <-- reply(2)
+I[21:44:33.137] --> textDocument/publishDiagnostics
+I[21:44:33.137] --> reply:textDocument/documentSymbol(24) 42 ms
+I[21:44:33.137] --> reply:textDocument/codeAction(25) 42 ms
+I[21:44:33.137] --> textDocument/clangd.fileStatus
+I[21:44:33.141] <-- textDocument/semanticTokens/full(26)
+I[21:44:33.141] --> reply:textDocument/semanticTokens/full(26) 0 ms
+I[21:44:33.141] --> textDocument/clangd.fileStatus
+I[21:44:33.141] <-- clangd/inlayHints(27)
+I[21:44:33.141] <-- textDocument/documentLink(28)
+I[21:44:33.141] <-- textDocument/documentHighlight(29)
+I[21:44:33.141] --> reply:clangd/inlayHints(27) 0 ms
+I[21:44:33.141] --> reply:textDocument/documentLink(28) 0 ms
+I[21:44:33.142] --> reply:textDocument/documentHighlight(29) 0 ms
+I[21:44:33.142] --> textDocument/clangd.fileStatus
+I[21:44:33.286] <-- textDocument/codeAction(30)
+I[21:44:33.286] --> reply:textDocument/codeAction(30) 0 ms
+I[21:44:33.286] --> textDocument/clangd.fileStatus
+I[21:44:33.322] <-- textDocument/documentSymbol(31)
+I[21:44:33.323] --> reply:textDocument/documentSymbol(31) 0 ms
+I[21:44:33.323] --> textDocument/clangd.fileStatus
+I[21:44:33.804] <-- textDocument/semanticTokens/full/delta(32)
+I[21:44:33.805] --> reply:textDocument/semanticTokens/full/delta(32) 0 ms
+I[21:44:33.805] --> textDocument/clangd.fileStatus
+I[21:44:38.489] <-- textDocument/codeAction(33)
+I[21:44:38.491] --> reply:textDocument/codeAction(33) 1 ms
+I[21:44:38.491] --> textDocument/clangd.fileStatus
+I[21:44:38.553] <-- textDocument/documentLink(34)
+I[21:44:38.553] --> reply:textDocument/documentLink(34) 0 ms
+I[21:44:38.554] --> textDocument/clangd.fileStatus
+I[21:44:38.641] <-- textDocument/codeAction(35)
+I[21:44:38.641] --> reply:textDocument/codeAction(35) 0 ms
+I[21:44:38.641] --> textDocument/clangd.fileStatus
+I[21:44:38.681] <-- textDocument/documentSymbol(36)
+I[21:44:38.681] <-- textDocument/semanticTokens/full/delta(37)
+I[21:44:38.681] --> reply:textDocument/documentSymbol(36) 0 ms
+I[21:44:38.681] --> reply:textDocument/semanticTokens/full/delta(37) 0 ms
+I[21:44:38.682] --> textDocument/clangd.fileStatus
+I[21:44:38.739] <-- clangd/inlayHints(38)
+I[21:44:38.739] --> reply:clangd/inlayHints(38) 0 ms
+I[21:44:38.739] --> textDocument/clangd.fileStatus
+I[21:44:40.428] <-- textDocument/codeAction(39)
+I[21:44:40.428] --> reply:textDocument/codeAction(39) 0 ms
+I[21:44:40.428] --> textDocument/clangd.fileStatus
+I[21:44:40.483] <-- textDocument/documentLink(40)
+I[21:44:40.483] --> reply:textDocument/documentLink(40) 0 ms
+I[21:44:40.483] --> textDocument/clangd.fileStatus
+I[21:44:40.485] <-- clangd/inlayHints(41)
+I[21:44:40.485] --> reply:clangd/inlayHints(41) 0 ms
+I[21:44:40.485] --> textDocument/clangd.fileStatus
+I[21:44:40.530] <-- textDocument/documentHighlight(42)
+I[21:44:40.530] --> reply:textDocument/documentHighlight(42) 0 ms
+I[21:44:40.530] --> textDocument/clangd.fileStatus
+I[21:44:40.547] <-- textDocument/semanticTokens/full/delta(43)
+I[21:44:40.547] --> reply:textDocument/semanticTokens/full/delta(43) 0 ms
+I[21:44:40.547] <-- textDocument/codeAction(44)
+I[21:44:40.548] --> reply:textDocument/codeAction(44) 0 ms
+I[21:44:40.548] --> textDocument/clangd.fileStatus
+I[21:44:40.582] <-- textDocument/documentSymbol(45)
+I[21:44:40.582] --> reply:textDocument/documentSymbol(45) 0 ms
+I[21:44:40.582] --> textDocument/clangd.fileStatus
+I[21:44:43.281] <-- textDocument/didOpen
+I[21:44:43.282] <-- textDocument/documentSymbol(46)
+I[21:44:43.282] <-- textDocument/semanticTokens/full(47)
+I[21:44:43.282] <-- textDocument/codeAction(48)
+I[21:44:43.282] Failed to find compilation database for /home/leonardojulianplus/hola_mundo.c
+I[21:44:43.282] ASTWorker building file /home/leonardojulianplus/hola_mundo.c version 1 with command clangd fallback
+[/home/leonardojulianplus]
+/usr/bin/clang -resource-dir=/usr/lib/llvm-14/lib/clang/14.0.6 -- /home/leonardojulianplus/hola_mundo.c
+I[21:44:43.284] --> textDocument/clangd.fileStatus
+I[21:44:43.305] <-- clangd/inlayHints(49)
+I[21:44:43.305] <-- textDocument/documentLink(50)
+I[21:44:43.319] --> workspace/semanticTokens/refresh(3)
+I[21:44:43.319] --> textDocument/clangd.fileStatus
+I[21:44:43.319] --> textDocument/clangd.fileStatus
+I[21:44:43.325] <-- reply(3)
+I[21:44:43.328] --> textDocument/publishDiagnostics
+I[21:44:43.328] --> reply:textDocument/documentSymbol(46) 46 ms
+I[21:44:43.328] --> reply:textDocument/semanticTokens/full(47) 46 ms
+I[21:44:43.329] --> reply:textDocument/codeAction(48) 46 ms
+I[21:44:43.329] --> reply:clangd/inlayHints(49) 23 ms
+I[21:44:43.329] --> reply:textDocument/documentLink(50) 23 ms
+I[21:44:43.329] --> textDocument/clangd.fileStatus
+I[21:44:43.507] <-- textDocument/codeAction(51)
+I[21:44:43.508] --> reply:textDocument/codeAction(51) 0 ms
+I[21:44:43.508] --> textDocument/clangd.fileStatus
+I[21:44:43.536] <-- textDocument/documentSymbol(52)
+I[21:44:43.537] --> reply:textDocument/documentSymbol(52) 0 ms
+I[21:44:43.537] --> textDocument/clangd.fileStatus
+I[21:44:43.903] <-- textDocument/semanticTokens/full/delta(53)
+I[21:44:43.903] --> reply:textDocument/semanticTokens/full/delta(53) 0 ms
+I[21:44:43.903] --> textDocument/clangd.fileStatus
+I[21:44:45.385] <-- textDocument/codeAction(54)
+I[21:44:45.386] --> reply:textDocument/codeAction(54) 0 ms
+I[21:44:45.386] --> textDocument/clangd.fileStatus
+I[21:44:45.458] <-- textDocument/documentLink(55)
+I[21:44:45.459] --> reply:textDocument/documentLink(55) 0 ms
+I[21:44:45.459] --> textDocument/clangd.fileStatus
+I[21:44:45.459] <-- clangd/inlayHints(56)
+I[21:44:45.459] --> reply:clangd/inlayHints(56) 0 ms
+I[21:44:45.459] --> textDocument/clangd.fileStatus
+I[21:44:45.490] <-- textDocument/documentHighlight(57)
+I[21:44:45.490] --> reply:textDocument/documentHighlight(57) 0 ms
+I[21:44:45.490] --> textDocument/clangd.fileStatus
+I[21:44:45.533] <-- textDocument/semanticTokens/full/delta(58)
+I[21:44:45.533] <-- textDocument/documentSymbol(59)
+I[21:44:45.533] <-- textDocument/codeAction(60)
+I[21:44:45.533] --> reply:textDocument/semanticTokens/full/delta(58) 0 ms
+I[21:44:45.534] --> reply:textDocument/documentSymbol(59) 0 ms
+I[21:44:45.534] --> reply:textDocument/codeAction(60) 0 ms
+I[21:44:45.534] --> textDocument/clangd.fileStatus
+I[21:44:48.879] <-- textDocument/codeAction(61)
+I[21:44:48.879] --> reply:textDocument/codeAction(61) 0 ms
+I[21:44:48.879] --> textDocument/clangd.fileStatus
+I[21:44:48.919] <-- textDocument/documentLink(62)
+I[21:44:48.919] --> reply:textDocument/documentLink(62) 0 ms
+I[21:44:48.919] --> textDocument/clangd.fileStatus
+I[21:44:49.007] <-- textDocument/codeAction(63)
+I[21:44:49.008] --> reply:textDocument/codeAction(63) 0 ms
+I[21:44:49.008] --> textDocument/clangd.fileStatus
+I[21:44:49.033] <-- textDocument/semanticTokens/full/delta(64)
+I[21:44:49.034] --> reply:textDocument/semanticTokens/full/delta(64) 0 ms
+I[21:44:49.034] --> textDocument/clangd.fileStatus
+I[21:44:49.034] <-- clangd/inlayHints(65)
+I[21:44:49.034] --> reply:clangd/inlayHints(65) 0 ms
+I[21:44:49.034] --> textDocument/clangd.fileStatus
+I[21:44:49.060] <-- textDocument/documentSymbol(66)
+I[21:44:49.060] --> reply:textDocument/documentSymbol(66) 0 ms
+I[21:44:49.060] --> textDocument/clangd.fileStatus
+I[21:45:17.379] <-- textDocument/hover(67)
+I[21:45:17.380] --> reply:textDocument/hover(67) 1 ms
+I[21:45:17.381] --> textDocument/clangd.fileStatus
+I[21:47:21.104] <-- textDocument/codeAction(68)
+I[21:47:21.104] --> reply:textDocument/codeAction(68) 0 ms
+I[21:47:21.104] --> textDocument/clangd.fileStatus
+I[21:47:21.147] <-- textDocument/documentLink(69)
+I[21:47:21.147] <-- clangd/inlayHints(70)
+I[21:47:21.147] --> reply:textDocument/documentLink(69) 0 ms
+I[21:47:21.148] --> reply:clangd/inlayHints(70) 0 ms
+I[21:47:21.148] --> textDocument/clangd.fileStatus
+I[21:47:21.198] <-- textDocument/documentHighlight(71)
+I[21:47:21.199] --> reply:textDocument/documentHighlight(71) 0 ms
+I[21:47:21.199] --> textDocument/clangd.fileStatus
+I[21:47:21.247] <-- textDocument/codeAction(72)
+I[21:47:21.247] --> reply:textDocument/codeAction(72) 0 ms
+I[21:47:21.247] --> textDocument/clangd.fileStatus
+I[21:47:21.262] <-- textDocument/semanticTokens/full/delta(73)
+I[21:47:21.262] --> reply:textDocument/semanticTokens/full/delta(73) 0 ms
+I[21:47:21.263] --> textDocument/clangd.fileStatus
+I[21:47:21.287] <-- textDocument/documentSymbol(74)
+I[21:47:21.287] --> reply:textDocument/documentSymbol(74) 0 ms
+I[21:47:21.287] --> textDocument/clangd.fileStatus
+I[21:47:23.894] <-- textDocument/didClose
+I[21:47:23.894] --> textDocument/publishDiagnostics
+I[21:47:23.894] <-- textDocument/codeAction(75)
+I[21:47:23.894] --> reply:textDocument/codeAction(75) 0 ms
+I[21:47:23.894] --> textDocument/clangd.fileStatus
+I[21:47:23.915] <-- textDocument/documentLink(76)
+I[21:47:23.915] --> reply:textDocument/documentLink(76) 0 ms
+I[21:47:23.915] --> textDocument/clangd.fileStatus
+I[21:47:24.042] <-- clangd/inlayHints(77)
+I[21:47:24.042] <-- textDocument/codeAction(78)
+I[21:47:24.043] --> reply:clangd/inlayHints(77) 0 ms
+I[21:47:24.043] --> reply:textDocument/codeAction(78) 0 ms
+I[21:47:24.043] --> textDocument/clangd.fileStatus
+I[21:47:24.061] <-- textDocument/semanticTokens/full/delta(79)
+I[21:47:24.061] <-- textDocument/documentSymbol(80)
+I[21:47:24.061] --> reply:textDocument/semanticTokens/full/delta(79) 0 ms
+I[21:47:24.062] --> reply:textDocument/documentSymbol(80) 0 ms
+I[21:47:24.062] --> textDocument/clangd.fileStatus
+I[21:47:25.308] <-- textDocument/codeAction(81)
+I[21:47:25.324] --> reply:textDocument/codeAction(81) 15 ms
+I[21:47:25.324] --> textDocument/clangd.fileStatus
+I[21:47:25.345] <-- textDocument/documentLink(82)
+I[21:47:25.346] --> reply:textDocument/documentLink(82) 0 ms
+I[21:47:25.346] --> textDocument/clangd.fileStatus
+I[21:47:25.459] <-- textDocument/documentSymbol(83)
+I[21:47:25.460] --> reply:textDocument/documentSymbol(83) 0 ms
+I[21:47:25.460] --> textDocument/clangd.fileStatus
+I[21:47:25.540] <-- clangd/inlayHints(84)
+I[21:47:25.541] --> reply:clangd/inlayHints(84) 0 ms
+I[21:47:25.541] --> textDocument/clangd.fileStatus
+I[21:47:26.131] <-- textDocument/codeAction(85)
+I[21:47:26.132] --> reply:textDocument/codeAction(85) 0 ms
+I[21:47:26.132] --> textDocument/clangd.fileStatus
+I[21:47:26.163] <-- textDocument/documentLink(86)
+I[21:47:26.163] <-- clangd/inlayHints(87)
+I[21:47:26.164] --> reply:textDocument/documentLink(86) 0 ms
+I[21:47:26.164] --> reply:clangd/inlayHints(87) 0 ms
+I[21:47:26.164] --> textDocument/clangd.fileStatus
+I[21:47:26.276] <-- textDocument/semanticTokens/full/delta(88)
+I[21:47:26.276] <-- textDocument/codeAction(89)
+I[21:47:26.277] --> reply:textDocument/semanticTokens/full/delta(88) 1 ms
+I[21:47:26.277] --> reply:textDocument/codeAction(89) 1 ms
+I[21:47:26.277] --> textDocument/clangd.fileStatus
+I[21:47:26.294] <-- textDocument/documentSymbol(90)
+I[21:47:26.294] --> reply:textDocument/documentSymbol(90) 0 ms
+I[21:47:26.294] --> textDocument/clangd.fileStatus
+I[21:47:26.858] <-- textDocument/codeAction(91)
+I[21:47:26.858] --> reply:textDocument/codeAction(91) 0 ms
+I[21:47:26.859] --> textDocument/clangd.fileStatus
+I[21:47:26.930] <-- textDocument/documentLink(92)
+I[21:47:26.930] --> reply:textDocument/documentLink(92) 0 ms
+I[21:47:26.930] --> textDocument/clangd.fileStatus
+I[21:47:26.938] <-- clangd/inlayHints(93)
+I[21:47:26.939] --> reply:clangd/inlayHints(93) 0 ms
+I[21:47:26.939] --> textDocument/clangd.fileStatus
+I[21:47:26.971] <-- textDocument/semanticTokens/full/delta(94)
+I[21:47:26.971] --> reply:textDocument/semanticTokens/full/delta(94) 0 ms
+I[21:47:26.971] --> textDocument/clangd.fileStatus
+I[21:47:26.971] <-- textDocument/codeAction(95)
+I[21:47:26.971] --> reply:textDocument/codeAction(95) 0 ms
+I[21:47:26.972] --> textDocument/clangd.fileStatus
+I[21:47:27.010] <-- textDocument/documentSymbol(96)
+I[21:47:27.010] --> reply:textDocument/documentSymbol(96) 0 ms
+I[21:47:27.011] --> textDocument/clangd.fileStatus
+I[21:47:27.575] <-- textDocument/codeAction(97)
+I[21:47:27.575] --> reply:textDocument/codeAction(97) 0 ms
+I[21:47:27.575] --> textDocument/clangd.fileStatus
+I[21:47:27.684] <-- textDocument/documentLink(98)
+I[21:47:27.685] <-- clangd/inlayHints(99)
+I[21:47:27.685] --> reply:textDocument/documentLink(98) 0 ms
+I[21:47:27.685] --> reply:clangd/inlayHints(99) 0 ms
+I[21:47:27.685] --> textDocument/clangd.fileStatus
+I[21:47:27.687] <-- textDocument/documentSymbol(100)
+I[21:47:27.687] --> reply:textDocument/documentSymbol(100) 0 ms
+I[21:47:27.687] --> textDocument/clangd.fileStatus
+I[21:47:29.349] <-- textDocument/semanticTokens/full/delta(101)
+I[21:47:29.349] --> reply:textDocument/semanticTokens/full/delta(101) 0 ms
+I[21:47:29.349] --> textDocument/clangd.fileStatus

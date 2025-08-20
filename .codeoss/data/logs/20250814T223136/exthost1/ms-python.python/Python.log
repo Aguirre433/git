@@ -1,0 +1,26 @@
+2025-08-14 23:17:39.204 [info] Starting Environment refresh
+2025-08-14 23:17:39.204 [info] Searching for interpreters in posix paths locator
+2025-08-14 23:17:39.204 [info] Searching for pyenv environments
+2025-08-14 23:17:39.204 [info] Searching for conda environments
+2025-08-14 23:17:39.204 [info] Searching for global virtual environments
+2025-08-14 23:17:39.204 [info] Searching for custom virtual environments
+2025-08-14 23:17:39.204 [info] pyenv is not installed
+2025-08-14 23:17:39.204 [info] Finished searching for pyenv environments: 22 milliseconds
+2025-08-14 23:17:39.204 [info] Finished searching for custom virtual envs: 21 milliseconds
+2025-08-14 23:17:39.204 [info] > conda info --json
+2025-08-14 23:17:39.204 [info] Finished searching for global virtual envs: 93 milliseconds
+2025-08-14 23:17:39.205 [info] Found: /bin/python --> /bin/python3.12
+2025-08-14 23:17:39.209 [info] Found: /bin/python3 --> /bin/python3.12
+2025-08-14 23:17:39.209 [info] Found: /bin/python3.12 --> /bin/python3.12
+2025-08-14 23:17:39.271 [info] Found: /usr/bin/python --> /usr/bin/python3.12
+2025-08-14 23:17:39.272 [info] Found: /usr/bin/python3 --> /usr/bin/python3.12
+2025-08-14 23:17:39.273 [info] Found: /usr/bin/python3.12 --> /usr/bin/python3.12
+2025-08-14 23:17:39.419 [info] Finished searching for interpreters in posix paths locator: 320 milliseconds
+2025-08-14 23:17:39.419 [info] > /bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2025-08-14 23:17:39.480 [info] > /usr/bin/python -I /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/get_output_via_markers.py /google/devshell/editor/code-oss-for-cloud-shell/extensions/ms-python.python/python_files/interpreterInfo.py
+2025-08-14 23:17:39.480 [info] Environments refresh paths discovered (event): 408 milliseconds
+2025-08-14 23:17:39.480 [info] Environments refresh paths discovered: 408 milliseconds
+2025-08-14 23:17:39.804 [info] Environments refresh finished (event): 732 milliseconds
+2025-08-14 23:17:39.821 [info] Environment refresh took 754 milliseconds
+2025-08-14 23:17:39.836 [info] Python interpreter path: /bin/python
+2025-08-14 23:17:47.689 [info] Starting Jedi language server for default.

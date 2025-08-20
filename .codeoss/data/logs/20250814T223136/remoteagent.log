@@ -1,0 +1,12 @@
+2025-08-14 22:31:37.060 [info] 
+
+
+
+
+2025-08-14 22:31:37.060 [info] Extension host agent started.
+2025-08-14 22:31:48.397 [info] [127.0.0.1][59fc8a9a][ManagementConnection] New connection established.
+2025-08-14 22:31:48.441 [info] [127.0.0.1][e833673b][ExtensionHostConnection] New connection established.
+2025-08-14 22:31:48.887 [info] ComputeTargetPlatform: linux-x64
+2025-08-14 22:31:49.801 [info] [127.0.0.1][e833673b][ExtensionHostConnection] <1210> Launched Extension Host Process.
+2025-08-14 22:32:07.822 [info] ComputeTargetPlatform: linux-x64
+2025-08-15 00:08:12.553 [info] [127.0.0.1][59fc8a9a][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...

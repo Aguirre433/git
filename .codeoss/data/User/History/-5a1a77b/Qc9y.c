@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+int main ()  {
+    int opcion;
+    float num1, num2, num3;
+
+    do { 
+        printf("\n--- Calculadora en C ---\n");
+        printf("1. Sumar\n");
+         printf("2. Restar\n");
+          printf("3. Multiplicar\n");
+           printf("4. Dividir\n");
+            printf("5. salir\n");
+            printf("Elige una opcion: ");
+            scanf("%d",&opcion);")
+    }
+}

@@ -1,0 +1,5 @@
+#include <stdio.h>
+
+void mostrarNuero(int numero)  {
+    prinft("El numero es")
+}
